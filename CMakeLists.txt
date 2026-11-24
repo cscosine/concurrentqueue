@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.9)
-project(concurrentqueue VERSION 1.0.0)
+project(concurrentqueue VERSION 1.0.5)
 
 include(GNUInstallDirs)
 include(CMakePackageConfigHelpers)
